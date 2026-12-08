@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deeptime-mcp"
+version = "0.2.0"
+description = "Zero-dependency, read-only MCP server connecting AI agents to Deeptime Global Observatory (1,000-year civilizational radar & open-data market indicators)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Deeptime Inc.", email = "info@deeptimeinc.com" }]
+keywords = ["mcp", "model-context-protocol", "ai-agent", "open-data", "deeptime", "long-term-thinking"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://deeptimeinc.com/"
+Documentation = "https://news.deeptimeinc.com/agents.html"
+Repository = "https://github.com/deeptimeInc/deeptime-mcp"
+
+[project.scripts]
+deeptime-mcp = "server:main"
