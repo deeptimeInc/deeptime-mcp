@@ -1,6 +1,6 @@
 # Deeptime MCP Server (`deeptime-mcp`)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-1b4d3e.svg)](./LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-1b4d3e.svg)](./LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(Python%20stdlib)-b84a27.svg)](#quick-setup)
 [![Auth: None](https://img.shields.io/badge/Auth-Zero%20Auth%20(Read--Only)-14201c.svg)](#tools-provided)
 
@@ -68,4 +68,4 @@ Add to `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Antigravity `
 
 ## License
 
-MIT © 2025–2026 [Deeptime Inc.](https://deeptimeinc.com/)
+Apache-2.0 © 2025–2026 [Deeptime Inc.](https://deeptimeinc.com/)

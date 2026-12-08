@@ -7,7 +7,7 @@ name = "deeptime-mcp"
 version = "0.2.0"
 description = "Zero-dependency, read-only MCP server connecting AI agents to Deeptime Global Observatory (1,000-year civilizational radar & open-data market indicators)."
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 requires-python = ">=3.9"
 authors = [{ name = "Deeptime Inc.", email = "info@deeptimeinc.com" }]
 keywords = ["mcp", "model-context-protocol", "ai-agent", "open-data", "deeptime", "long-term-thinking"]
