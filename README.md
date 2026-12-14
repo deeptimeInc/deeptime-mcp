@@ -3,6 +3,7 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-1b4d3e.svg)](./LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(Python%20stdlib)-b84a27.svg)](#quick-setup)
 [![Auth: None](https://img.shields.io/badge/Auth-Zero%20Auth%20(Read--Only)-14201c.svg)](#tools-provided)
+[![Glama MCP Directory](https://img.shields.io/badge/Glama-MCP%20Server-1b4d3e.svg)](https://glama.ai/mcp/servers/deeptimeInc/deeptime-mcp)
 
 Zero-dependency, zero-auth, read-only **Model Context Protocol (MCP)** server connecting any AI agent (Claude Desktop, Cursor, Antigravity, Windsurf, Cline, etc.) to the **Deeptime Global Observatory** ([deeptimeinc.com](https://deeptimeinc.com/) / [news.deeptimeinc.com](https://news.deeptimeinc.com/)).
 
@@ -55,6 +56,15 @@ Add to `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Antigravity `
 - **OpenAPI 3.1 Spec**: `https://news.deeptimeinc.com/openapi.json`
 - **A2A Agent Card**: `https://deeptimeinc.com/.well-known/agent.json`
 - **Human Hub**: `https://news.deeptimeinc.com/agents.html`
+
+---
+
+## Try & Inspect on Glama
+
+You can also view the official listing for `deeptime-mcp` on [Glama MCP Servers](https://glama.ai/mcp/servers/deeptimeInc/deeptime-mcp) to:
+
+- browse the server's four tools and inspect its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
